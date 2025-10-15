@@ -12,7 +12,7 @@ import { useAuth } from '../../context/AuthContext';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { collection, query, where, orderBy, limit, getDocs } from 'firebase/firestore';
-import { db } from '../../firebase.config';
+import { db } from '../../config/firebase';
 
 interface Transaction {
   id: string;
